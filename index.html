@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhoneHub - Mobile Shop</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+        html{
+            scroll-behavior:smooth;
+        }
+    </style>
+</head>
+<body class="bg-gray-100">
+
+    <!-- Navbar -->
+    <nav class="bg-black text-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex justify-between items-center h-16">
+
+                <!-- Logo -->
+                <div class="flex items-center space-x-2">
+                    <img src="https://cdn-icons-png.flaticon.com/512/545/545245.png"
+                         class="w-10 h-10"
+                         alt="Logo">
+                    <h1 class="text-2xl font-bold text-blue-400">
+                        PhoneHub
+                    </h1>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="hover:text-blue-400">Home</a>
+                    <a href="#products" class="hover:text-blue-400">Products</a>
+                    <a href="#about" class="hover:text-blue-400">About</a>
+                    <a href="#contact" class="hover:text-blue-400">Contact</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <label for="menu-toggle"
+                    class="md:hidden cursor-pointer text-3xl">
+                    ☰
+                </label>
+            </div>
+
+            <!-- Hidden Checkbox -->
+            <input type="checkbox" id="menu-toggle" class="hidden peer">
+
+            <!-- Mobile Menu -->
+            <div class="hidden peer-checked:block md:hidden pb-4">
+                <a href="#home" class="block py-2 hover:text-blue-400">Home</a>
+                <a href="#products" class="block py-2 hover:text-blue-400">Products</a>
+                <a href="#about" class="block py-2 hover:text-blue-400">About</a>
+                <a href="#contact" class="block py-2 hover:text-blue-400">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home"
+        class="min-h-screen flex items-center bg-gradient-to-r from-blue-600 to-purple-700 text-white">
+
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-10 items-center">
+
+            <div>
+                <h1 class="text-5xl font-bold mb-6">
+                    Latest Smartphones
+                </h1>
+
+                <p class="text-lg mb-6">
+                    Discover premium smartphones from top brands at
+                    unbeatable prices. Shop the newest models today.
+                </p>
+
+                <a href="#products"
+                    class="bg-white text-blue-700 px-6 py-3 rounded-lg font-bold hover:bg-gray-200">
+                    Shop Now
+                </a>
+            </div>
+
+            <div>
+                <img
+                    src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800"
+                    alt="Phone"
+                    class="rounded-2xl shadow-2xl">
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Products -->
+    <section id="products" class="py-16 bg-white">
+
+        <h2 class="text-4xl font-bold text-center mb-10">
+            Popular Phones
+        </h2>
+
+        <div class="max-w-7xl mx-auto px-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <!-- Card 1 -->
+            <div class="bg-gray-100 rounded-xl shadow-lg overflow-hidden hover:scale-105 duration-300">
+                <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=800"
+                    class="w-full h-64 object-cover">
+                <div class="p-5">
+                    <h3 class="text-xl font-bold">iPhone 16 Pro</h3>
+                    <p class="text-gray-600 mt-2">
+                        Premium Apple flagship smartphone.
+                    </p>
+                    <button class="mt-4 bg-blue-600 text-white px-4 py-2 rounded">
+                        Buy Now
+                    </button>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="bg-gray-100 rounded-xl shadow-lg overflow-hidden hover:scale-105 duration-300">
+                <img src="https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=800"
+                    class="w-full h-64 object-cover">
+                <div class="p-5">
+                    <h3 class="text-xl font-bold">Samsung Galaxy S25</h3>
+                    <p class="text-gray-600 mt-2">
+                        Stunning display and performance.
+                    </p>
+                    <button class="mt-4 bg-blue-600 text-white px-4 py-2 rounded">
+                        Buy Now
+                    </button>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="bg-gray-100 rounded-xl shadow-lg overflow-hidden hover:scale-105 duration-300">
+                <img src="https://images.unsplash.com/photo-1565849904461-04a58ad377e0?w=800"
+                    class="w-full h-64 object-cover">
+                <div class="p-5">
+                    <h3 class="text-xl font-bold">Google Pixel</h3>
+                    <p class="text-gray-600 mt-2">
+                        Amazing camera and AI features.
+                    </p>
+                    <button class="mt-4 bg-blue-600 text-white px-4 py-2 rounded">
+                        Buy Now
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-16 bg-gray-200">
+
+        <div class="max-w-6xl mx-auto px-6 text-center">
+
+            <h2 class="text-4xl font-bold mb-6">
+                About PhoneHub
+            </h2>
+
+            <p class="text-lg text-gray-700">
+                PhoneHub is your trusted destination for the latest
+                smartphones and accessories. We offer premium devices,
+                competitive prices, and excellent customer service.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-16 bg-black text-white">
+
+        <div class="max-w-4xl mx-auto px-6 text-center">
+
+            <h2 class="text-4xl font-bold mb-6">
+                Contact Us
+            </h2>
+
+            <p>Email: info@phonehub.com</p>
+            <p>Phone: +91 98765 43210</p>
+            <p>Address: Kochi, Kerala, India</p>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white text-center py-5">
+        © 2026 PhoneHub. All Rights Reserved.
+    </footer>
+
+</body>
+</html>
